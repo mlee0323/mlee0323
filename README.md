@@ -23,6 +23,12 @@ Currently leading a project focused on:
 
 ---
 
+## 📜 Certifications
+
+[![AWS Certified Solutions Architect - Associate](https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://www.credly.com/badges/a734a495-c0f6-4f09-acb8-c8e9b8bdbaba)
+
+---
+
 ## 🇰🇷 소개
 
 AWS 기반 클라우드 인프라 설계와 DevOps 자동화에 집중하고 있습니다.  
